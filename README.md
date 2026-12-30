@@ -1,6 +1,7 @@
 # Hi, I'm Maxim 👋
 <p>
-I already have several projects in in JavaScript, HTML and CSS, typescipt
+I already have several projects in in JavaScript, HTML, CSS and typescipt
+   
 I am currently learning c++
 </p>
 
