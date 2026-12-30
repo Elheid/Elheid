@@ -14,8 +14,8 @@ I am currently learning c++
 ## 🛠 Technical Stack
 *   C++, Qt
 *   JavaScript, TypeScript, React
-*   MySQL, PostgreSQL,
-*   GitHub
+*   MySQL, PostgreSQL, Sqlite
+*   Git
 *   Docker
 
 ### My opensource projects
